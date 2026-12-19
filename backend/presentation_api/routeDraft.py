@@ -25,6 +25,7 @@ class RouteStopRequest(BaseModel):
     date: str | None = None
     isAnchor: bool | None = None
     fromPersona: bool | None = None
+    imageUrl: str | None = None
 
 
 class RouteDraftRequest(BaseModel):

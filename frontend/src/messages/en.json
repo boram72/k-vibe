@@ -102,10 +102,11 @@
     "close_attractions": "Close attraction recommendations"
   },
   "placeDetail": {
+    "review_anonymous": "Anonymous traveler",
     "add_to_route": "Add to Route",
     "added_to_route": "Added to your route",
     "added_label": "Added",
-    "info_unavailable": "Service coming soon",
+    "info_unavailable": "Not available",
     "go_back": "Go Back",
     "tab_detail": "Details",
     "tab_reviews": "Reviews",
@@ -316,6 +317,7 @@
     }
   },
   "route": {
+    "category_sns": "SNS spot",
     "title": "My Route",
     "help_title": "Plan Your Days",
     "help_body": "Drag stops to reorder, or use the up/down buttons. Tap a stop's time to set a specific date/time — everything after it recalculates from there.",
@@ -438,7 +440,7 @@
     "edit_name": "Edit name",
     "edit_name_error": "Couldn't save your name. Please try again.",
     "stats_places": "Places",
-    "stats_routes": "Routes",
+    "stats_route_stops": "Route stops",
     "saved_places": "Saved Places",
     "no_saved_places": "No saved places yet",
     "no_saved_places_hint": "Open the map, choose a place, and tap the heart.",
@@ -465,7 +467,7 @@
     "continue_google": "Continue with Google",
     "continue_guest": "Continue as guest",
     "available_without_login": "Available without signing in",
-    "guest_features": ["Map and SNS Analyzer", "Build and edit routes", "Facility Radar"],
+    "guest_features": ["Map and SNS Analyzer", "Build and edit routes", "Browse star routes"],
     "credentials_divider": "Or continue with username",
     "username_label": "Username",
     "password_label": "Password",

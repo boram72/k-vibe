@@ -74,7 +74,7 @@ def upsert_place(
 ) -> dict | None:
     """place_id(TourAPI contentid) 기준으로 장소 스냅샷을 upsert한다.
 
-    호출부마다 갖고 있는 필드가 달라(route-draft는 imageUrl 없음, saved-places는
+    호출부마다 갖고 있는 필드가 달라(saved-places는
     description 없음 등) None인 필드는 payload에서 아예 제외해 기존 값을 덮어쓰지 않는다.
     """
     client = get_supabase_client()

@@ -102,10 +102,11 @@
     "close_attractions": "おすすめ観光地を閉じる"
   },
   "placeDetail": {
+    "review_anonymous": "匿名の旅行者",
     "add_to_route": "ルートに追加",
     "added_to_route": "ルートに追加しました",
     "added_label": "追加済み",
-    "info_unavailable": "サービス準備中",
+    "info_unavailable": "情報なし",
     "go_back": "戻る",
     "tab_detail": "詳細",
     "tab_reviews": "レビュー",
@@ -316,6 +317,7 @@
     }
   },
   "route": {
+    "category_sns": "SNSスポット",
     "title": "マイルート",
     "help_title": "旅程を作る",
     "help_body": "スポットをドラッグして順番を変更、または上下ボタンで調整できます。時間をタップすると日付/時刻を直接設定でき、それ以降の予定はそこから再計算されます。",
@@ -438,7 +440,7 @@
     "edit_name": "名前を編集",
     "edit_name_error": "名前を保存できませんでした。もう一度お試しください。",
     "stats_places": "保存した場所",
-    "stats_routes": "ルート",
+    "stats_route_stops": "ルートのスポット",
     "saved_places": "保存した場所",
     "no_saved_places": "まだ保存した場所はありません",
     "no_saved_places_hint": "マップで場所を選んでハートをタップしてみましょう。",
@@ -465,7 +467,7 @@
     "continue_google": "Googleで続ける",
     "continue_guest": "ゲストとして続ける",
     "available_without_login": "ログインなしでも利用可能",
-    "guest_features": ["マップ・SNS分析", "ルートの作成・編集", "施設レーダー"],
+    "guest_features": ["マップ・SNS分析", "ルートの作成・編集", "スターのルートを見る"],
     "credentials_divider": "またはユーザー名で続ける",
     "username_label": "ユーザー名",
     "password_label": "パスワード",

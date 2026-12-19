@@ -102,10 +102,11 @@
     "close_attractions": "관광지 추천 닫기"
   },
   "placeDetail": {
+    "review_anonymous": "익명 여행자",
     "add_to_route": "루트에 추가",
     "added_to_route": "루트에 추가됐어요",
     "added_label": "추가됨",
-    "info_unavailable": "서비스 준비중",
+    "info_unavailable": "정보 없음",
     "go_back": "돌아가기",
     "tab_detail": "상세",
     "tab_reviews": "리뷰",
@@ -316,6 +317,7 @@
     }
   },
   "route": {
+    "category_sns": "SNS 스팟",
     "title": "내 루트",
     "help_title": "일정 짜기",
     "help_body": "방문지를 드래그해 순서를 바꾸거나, 위/아래 버튼을 쓰세요. 스팟의 시각을 탭하면 날짜/시각을 직접 정할 수 있고, 그 이후 일정은 거기서부터 다시 계산돼요.",
@@ -438,7 +440,7 @@
     "edit_name": "이름 수정",
     "edit_name_error": "이름을 저장하지 못했어요. 다시 시도해주세요.",
     "stats_places": "찜한 장소",
-    "stats_routes": "루트",
+    "stats_route_stops": "루트 스팟",
     "saved_places": "찜한 장소",
     "no_saved_places": "아직 찜한 장소가 없어요",
     "no_saved_places_hint": "지도에서 장소를 고르고 하트를 눌러보세요.",
@@ -465,7 +467,7 @@
     "continue_google": "Google로 계속하기",
     "continue_guest": "게스트로 계속하기",
     "available_without_login": "로그인 없이도 이용 가능",
-    "guest_features": ["지도 및 SNS 분석", "루트 생성 및 편집", "편의시설 레이더"],
+    "guest_features": ["지도 및 SNS 분석", "루트 생성 및 편집", "스타 루트 둘러보기"],
     "credentials_divider": "또는 아이디로 계속하기",
     "username_label": "아이디",
     "password_label": "비밀번호",

@@ -318,6 +318,7 @@
   },
   "route": {
     "category_sns": "SNS地点",
+    "category_business": "其他地点",
     "title": "我的路线",
     "help_title": "规划行程",
     "help_body": "拖动站点可调整顺序，或使用上下按钮。点击站点时间可直接设置日期/时间，之后的行程会从那里重新计算。",

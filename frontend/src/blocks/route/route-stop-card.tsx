@@ -5,6 +5,7 @@ import { CheckCircle2, GripVertical, Headphones, MapPin, X } from 'lucide-react'
 import { CrowdBadge } from '@/blocks/common/crowd-badge'
 import type { RouteStop } from '@/lib/route-draft'
 import { cn } from '@/lib/utils'
+import { PLACE_CATEGORIES } from '@/types/place'
 
 interface RouteStopCardProps {
   stop: RouteStop
@@ -26,6 +27,15 @@ export function RouteStopCard({
   onDocent,
 }: RouteStopCardProps) {
   const { t } = useTranslation()
+  // stop.category는 출처마다 값이 달라(Map=PlaceCategory id, Analyze='SNS',
+  // 그 외 임의 문자열) 그대로 노출하면 영문 원문이 보인다 — 아는 값만 번역하고
+  // 모르는 값은 원문 유지('all' 폴백으로 "전체"라고 잘못 표시하지 않기 위함).
+  const categoryMeta = PLACE_CATEGORIES.find((c) => c.id !== 'all' && c.id === stop.category)
+  const categoryLabel = categoryMeta
+    ? t(categoryMeta.labelKey)
+    : stop.category === 'SNS'
+      ? t('route.category_sns')
+      : stop.category
 
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id: stop.id })
   const style = { transform: CSS.Transform.toString(transform), transition }
@@ -133,7 +143,7 @@ export function RouteStopCard({
             </div>
             <div className="min-w-0 flex-1">
               {nameAndBadge}
-              <p className="mt-1 text-xs text-muted-foreground">{stop.category}</p>
+              <p className="mt-1 text-xs text-muted-foreground">{categoryLabel}</p>
             </div>
           </div>
           <div className="flex items-center justify-end gap-2">
@@ -158,7 +168,7 @@ export function RouteStopCard({
         </div>
         <div className="min-w-0 flex-1">
           {nameAndBadge}
-          <p className="mt-0.5 text-xs text-muted-foreground">{stop.category}</p>
+          <p className="mt-0.5 text-xs text-muted-foreground">{categoryLabel}</p>
         </div>
         <div className="flex shrink-0 items-center gap-1">
           {docentBtn}

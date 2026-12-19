@@ -45,6 +45,7 @@ def _to_stop(row: dict) -> dict:
         "date": row.get("stop_date"),
         "isAnchor": row.get("is_anchor"),
         "fromPersona": row.get("from_persona"),
+        "imageUrl": location.get("image_url"),
     }
 
 
@@ -78,6 +79,7 @@ def save_route_draft(username: str, stops: list[dict]) -> list[dict]:
             address=stop.get("address"),
             latitude=stop.get("lat"),
             longitude=stop.get("lng"),
+            image_url=stop.get("imageUrl"),
             tags=stop.get("tags"),
             crowd_level=stop.get("crowdLevel"),
         )

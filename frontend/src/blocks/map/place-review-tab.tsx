@@ -64,6 +64,14 @@ function StarRatingDisplay({ rating }: { rating: number }) {
   )
 }
 
+// display_name이 비어 있는 OAuth 사용자는 username이 "google_113373…"/"kakao_…" 같은
+// provider 내부 ID라 그대로 노출하면 어색하다 — 이 경우만 익명 라벨로 대체한다.
+function getReviewerName(displayName: string | null, username: string, anonymousLabel: string): string {
+  if (displayName?.trim()) return displayName
+  if (/^(google|kakao)_/.test(username)) return anonymousLabel
+  return username
+}
+
 export function PlaceReviewTab({ placeId }: PlaceReviewTabProps) {
   const { t, i18n } = useTranslation()
   const { user } = useAuth()
@@ -222,7 +230,7 @@ export function PlaceReviewTab({ placeId }: PlaceReviewTabProps) {
             return (
               <div key={review.id} className="rounded-xl border border-border bg-background p-3">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-foreground">{review.displayName ?? review.username}</p>
+                  <p className="text-xs font-semibold text-foreground">{getReviewerName(review.displayName, review.username, t('placeDetail.review_anonymous'))}</p>
                   <div className="flex items-center gap-2">
                     <StarRatingDisplay rating={review.rating} />
                     {isMine && (

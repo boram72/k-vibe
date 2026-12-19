@@ -95,7 +95,7 @@ export function ProfileHeader({ onSignInClick }: ProfileHeaderProps) {
         </div>
         <div className="rounded-xl bg-muted p-3 text-center">
           <p className="text-lg font-bold text-foreground">{routeStopCount}</p>
-          <p className="text-xs text-muted-foreground">{t('profile.stats_routes')}</p>
+          <p className="text-xs text-muted-foreground">{t('profile.stats_route_stops')}</p>
         </div>
       </div>
 

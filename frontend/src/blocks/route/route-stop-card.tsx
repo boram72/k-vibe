@@ -7,6 +7,16 @@ import type { RouteStop } from '@/lib/route-draft'
 import { cn } from '@/lib/utils'
 import { PLACE_CATEGORIES } from '@/types/place'
 
+// PLACE_CATEGORIES(필터 칩)엔 없지만 루트 스팟에는 실제로 들어오는 값들 —
+// 'business'(카카오 상호명 검색 결과), 'SNS'(Analyze), 구 데이터의 cafe/photo/fun.
+const EXTRA_CATEGORY_LABEL_KEYS: Record<string, string> = {
+  business: 'route.category_business',
+  SNS: 'route.category_sns',
+  cafe: 'map.filter_cafe',
+  photo: 'map.filter_photo',
+  fun: 'map.filter_fun',
+}
+
 interface RouteStopCardProps {
   stop: RouteStop
   index: number
@@ -33,9 +43,7 @@ export function RouteStopCard({
   const categoryMeta = PLACE_CATEGORIES.find((c) => c.id !== 'all' && c.id === stop.category)
   const categoryLabel = categoryMeta
     ? t(categoryMeta.labelKey)
-    : stop.category === 'SNS'
-      ? t('route.category_sns')
-      : stop.category
+    : (EXTRA_CATEGORY_LABEL_KEYS[stop.category] ? t(EXTRA_CATEGORY_LABEL_KEYS[stop.category]) : stop.category)
 
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id: stop.id })
   const style = { transform: CSS.Transform.toString(transform), transition }

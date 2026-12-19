@@ -318,6 +318,7 @@
   },
   "route": {
     "category_sns": "SNS spot",
+    "category_business": "Other place",
     "title": "My Route",
     "help_title": "Plan Your Days",
     "help_body": "Drag stops to reorder, or use the up/down buttons. Tap a stop's time to set a specific date/time — everything after it recalculates from there.",

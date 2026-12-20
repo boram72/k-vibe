@@ -63,6 +63,8 @@ export function PlaceDetailSheet({ place, saved, onClose, onToggleSave }: PlaceD
       lat: place.lat,
       lng: place.lng,
       crowdLevel: place.crowdLevel,
+      // "내 루트"에서 다시 연 상세 팝업은 이 값으로 대표 사진을 그린다.
+      imageUrl: place.imageUrl,
     })
     toast.success(added ? t('placeDetail.added_to_route') : t('common.already_in_route'))
     onClose()

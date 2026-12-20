@@ -95,6 +95,7 @@ export function SavedPlacesGrid() {
       lat: place.lat,
       lng: place.lng,
       crowdLevel: place.crowdLevel,
+      imageUrl: place.imageUrl,
     })
     setRouteStopIds((prev) => new Set(prev).add(place.id))
     toast.success(added ? t('placeDetail.added_to_route') : t('common.already_in_route'))
